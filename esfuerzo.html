@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Esfuerzo</title>
+  <style>
+    :root{
+      --bg1: #fbc2eb;
+      --bg2: #a6c1ee;
+      --card: rgba(255,255,255,0.9);
+      --accent: #ff7a7a;
+      --text: #2b2d42;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+      font-family:"Poppins",system-ui,Arial;
+      background: linear-gradient(135deg,var(--bg1),var(--bg2));
+      color:var(--text);
+    }
+    .card{
+      width:100%;
+      max-width:820px;
+      background:var(--card);
+      border-radius:18px;
+      padding:36px;
+      box-shadow:0 12px 40px rgba(0,0,0,0.12);
+      text-align:center;
+    }
+    h1{
+      font-size:2.6rem;
+      margin-bottom:8px;
+      color:var(--text);
+    }
+    .hearts{
+      font-size:1.9rem;
+      color:var(--accent);
+      margin:10px 0 22px;
+      animation:pulse 1.4s infinite;
+    }
+    @keyframes pulse{
+      0%{transform:scale(1)}
+      50%{transform:scale(1.15)}
+      100%{transform:scale(1)}
+    }
+    p{
+      font-size:1.15rem;
+      line-height:1.6;
+      max-width:760px;
+      margin:0 auto;
+      color:var(--text);
+    }
+    .back{
+      display:inline-block;
+      margin-top:28px;
+      background:var(--text);
+      color:#fff;
+      padding:10px 22px;
+      border-radius:28px;
+      text-decoration:none;
+      font-weight:600;
+      transition:transform .18s ease, background .18s ease;
+    }
+    .back:hover{ transform:translateY(-4px); background:#222 }
+    @media (max-width:480px){
+      h1{font-size:2rem}
+      p{font-size:1rem}
+      .card{padding:20px}
+    }
+  </style>
+</head>
+<body>
+
+  <main class="card">
+    <h1>Esfuerzo 💪</h1>
+
+    <div class="hearts">💖💖💖</div>
+
+    <p>
+      Sé que eres una persona que ha trabajado duro y que ha pasado por momentos difíciles.
+      Has salido adelante con esfuerzo, por eso eres un ejemplo a seguir.  
+      Has luchado por lo que quieres y por tener lo que tienes hoy —no lo has obtenido fácil—,
+      y aun así no te has rendido. Sigue así: estoy seguro(a) de que vas para arriba y
+      que lograrás cumplir todas tus metas.
+    </p>
+
+    <div class="hearts">💖💖💖</div>
+
+    <a class="back" href="flor.html">Volver a la Flor</a>
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsabilidad</title>
+  <style>
+    :root{
+      --bg1: #c2e9fb;
+      --bg2: #a1c4fd;
+      --card: rgba(255,255,255,0.92);
+      --accent: #ff7a7a;
+      --text: #2b2d42;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+      font-family:"Poppins",system-ui,Arial;
+      background:linear-gradient(135deg,var(--bg1),var(--bg2));
+      color:var(--text);
+    }
+    .card{
+      max-width:820px;
+      width:100%;
+      background:var(--card);
+      border-radius:18px;
+      padding:36px;
+      text-align:center;
+      box-shadow:0 12px 40px rgba(0,0,0,0.12);
+    }
+    h1{
+      font-size:2.6rem;
+      margin-bottom:8px;
+    }
+    .hearts{
+      font-size:1.9rem;
+      color:var(--accent);
+      margin:10px 0 22px;
+      animation:pulse 1.4s infinite;
+    }
+    @keyframes pulse{
+      0%{transform:scale(1)}
+      50%{transform:scale(1.15)}
+      100%{transform:scale(1)}
+    }
+    p{
+      font-size:1.15rem;
+      line-height:1.7;
+      text-align:justify;
+      color:var(--text);
+    }
+    .back{
+      display:inline-block;
+      margin-top:28px;
+      background:var(--text);
+      color:#fff;
+      padding:10px 22px;
+      border-radius:28px;
+      text-decoration:none;
+      font-weight:600;
+      transition:transform .18s ease, background .18s ease;
+    }
+    .back:hover{transform:translateY(-4px);background:#222}
+    @media (max-width:480px){
+      h1{font-size:2rem}
+      p{font-size:1rem}
+      .card{padding:20px}
+    }
+  </style>
+</head>
+<body>
+
+  <main class="card">
+    <h1>Responsabilidad 🌟</h1>
+
+    <div class="hearts">💖💖💖</div>
+
+    <p>
+      Responsabilidad es más que una palabra: es la esencia de tu carácter.
+      Has demostrado que los sueños se construyen con compromiso y constancia,
+      asumiendo cada reto con valentía y cumpliendo cada tarea con integridad.
+    </p>
+    <br/>
+    <p>
+      Nunca has pasado por alto tus obligaciones; al contrario,
+      enfrentas cada desafío con determinación, dejando claro que
+      tu palabra vale y que tu esfuerzo es inquebrantable.
+      Tu ejemplo inspira a quienes te rodean y muestra
+      que la grandeza se forja en los actos de todos los días.
+    </p>
+
+    <div class="hearts">💖💖💖</div>
+
+    <a class="back" href="flor.html">Volver a la Flor</a>
+  </main>
+
+</body>
+</html>
